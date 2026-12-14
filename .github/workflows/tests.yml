@@ -8,7 +8,7 @@ jobs:
   server:
     strategy:
       matrix:
-        python-version: ['3.10']
+        python-version: ['3.12']
         ubuntu-version: ['ubuntu-24.04', 'ubuntu-26.04']
     uses: ./.github/workflows/server.yml
     with: 
@@ -18,7 +18,7 @@ jobs:
   pytest:
     strategy:
       matrix:
-        python-version: ['3.10']
+        python-version: ['3.12']
         ubuntu-version: ['ubuntu-24.04', 'ubuntu-26.04']
     uses: ./.github/workflows/pytest.yml
     with:
@@ -28,7 +28,7 @@ jobs:
   behave:
     strategy:
       matrix:
-        python-version: ['3.10']
+        python-version: ['3.12']
         ubuntu-version: ['ubuntu-24.04', 'ubuntu-26.04']
     uses: ./.github/workflows/behave.yml
     with:
