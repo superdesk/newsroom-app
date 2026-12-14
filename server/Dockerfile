@@ -1,4 +1,4 @@
-FROM ubuntu:22.04
+FROM ubuntu:24.04
 
 ENV DEBIAN_FRONTEND=noninteractive 
 
@@ -15,13 +15,13 @@ libmagic-dev \
 # windows
 dos2unix \
 # xmlsec
-pkg-config libxml2-dev libxmlsec1-dev \
+pkg-config libxmlsec1-dev \
 && rm -rf /var/lib/apt/lists/* 
 
 # install mongodb-tools
-RUN curl -sLO https://fastdl.mongodb.org/tools/db/mongodb-database-tools-ubuntu2204-x86_64-100.12.1.deb
-RUN dpkg -i mongodb-database-tools-ubuntu2204-x86_64-100.12.1.deb
-RUN rm mongodb-database-tools-ubuntu2204-x86_64-100.12.1.deb
+RUN curl -sLO https://fastdl.mongodb.org/tools/db/mongodb-database-tools-ubuntu2404-x86_64-100.20.1.deb
+RUN dpkg -i mongodb-database-tools-ubuntu2404-x86_64-100.20.1.deb
+RUN rm mongodb-database-tools-ubuntu2404-x86_64-100.20.1.deb
 
 # setup venv
 ENV VIRTUAL_ENV=/opt/venv
