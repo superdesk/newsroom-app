@@ -122,7 +122,7 @@ dnspython==2.9.2
     # via
     #   email-validator
     #   pymongo
-draftjs-exporter[lxml]==5.2.0
+draftjs-exporter[lxml]==7.3.1
     # via superdesk-core
 elasticsearch[async]==7.17.13
     # via
@@ -130,7 +130,7 @@ elasticsearch[async]==7.17.13
     #   superdesk-core
 email-validator==2.4.0
     # via wtforms
-eve @ git+https://github.com/superdesk/eve@1cc21d9f831479642abd6d060c836b01ff8f0472
+eve @ git+https://github.com/superdesk/eve@3a995df1dae5e950fab7f5151657d5f0af458355
     # via superdesk-core
 eve-elastic @ git+https://github.com/superdesk/eve-elastic@8d1c3c4818a39f3e35037fc4ca723041285da80f
     # via superdesk-core
