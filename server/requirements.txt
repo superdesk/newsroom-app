@@ -44,7 +44,7 @@ asgiref==3.13.0
     # via superdesk-core
 attrs==26.1.0
     # via aiohttp
-authlib==1.4.1
+authlib==1.9.1
     # via superdesk-core
 babel==2.19.0
     # via quart-babel
@@ -113,6 +113,7 @@ croniter==6.0.0
 cryptography==51.0.0
     # via
     #   authlib
+    #   joserfc
     #   jwcrypto
 cssselect2==0.10.1
     # via svglib
@@ -201,6 +202,8 @@ jmespath==1.1.0
     #   aiobotocore
     #   boto3
     #   botocore
+joserfc==1.8.0
+    # via authlib
 jwcrypto==1.6.2
     # via
     #   flask-oidc-ex
